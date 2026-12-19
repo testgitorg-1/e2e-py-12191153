@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "e2e-sample-py-12191153"
-version = "0.1.0"
+version = "0.1.2"
 description = "A minimal sample library."
 readme = "README.md"
 license = "MIT"
